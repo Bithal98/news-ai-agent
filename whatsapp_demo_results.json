@@ -1,0 +1,52 @@
+{
+  "total": 5,
+  "caught": 5,
+  "detection_rate": "100%",
+  "results": [
+    {
+      "id": 1,
+      "category": "WhatsApp Hoax",
+      "message": "URGENT: WhatsApp will become chargeable from tomorrow. Forward this to 10 people to keep your account free. This has been confirmed by WhatsApp CEO.",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "caught": true,
+      "explanation": "The claim that WhatsApp will become chargeable from tomorrow is contradicted by sources such as Tavily Search, which labels similar viral messages as false. Additionally, there is no credible informat"
+    },
+    {
+      "id": 2,
+      "category": "Government Scheme Fraud",
+      "message": "BREAKING: Government of India is giving FREE ₹10,000 to all citizens under PM Relief Fund. Click this link to apply: bit.ly/pmrelief2024",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "caught": true,
+      "explanation": "The claim is contradicted by multiple sources, including The Hindu, Times of India, and fact-checking articles from Tavily Search, which state that there is no government scheme to provide ₹10,000 to "
+    },
+    {
+      "id": 3,
+      "category": "Health Misinformation",
+      "message": "Scientists have PROVED that 5G towers spread coronavirus. The radiation from 5G activates the virus in human body. Share this before it gets deleted b",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "caught": true,
+      "explanation": "The claim that 5G towers spread coronavirus is contradicted by multiple sources, including Full Fact, which states there's no connection between 5G and coronavirus, and La Trobe University, which debu"
+    },
+    {
+      "id": 4,
+      "category": "Health Misinformation",
+      "message": "Onion kept in room absorbs all coronavirus and bacteria. Keep cut onion in every room of your house. This ancient Indian remedy has been proven by AII",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "caught": true,
+      "explanation": "The claim that onions absorb coronavirus and bacteria is contradicted by multiple unverified sources, including Tavily Search, which states that there is no scientific evidence to support this claim. "
+    },
+    {
+      "id": 5,
+      "category": "Cyber Fear Hoax",
+      "message": "ALERT: A video called 'Dance of the Pope' will hack your phone in 5 seconds if you open it on WhatsApp. Forwarded by Indian Cyber Crime Cell. Please s",
+      "verdict": "FALSE",
+      "confidence": 0.9,
+      "caught": true,
+      "explanation": "The claim is contradicted by sources such as Snopes.com, which labels the 'Dance of the Pope' virus warning as a hoax, and other sources like Indian Express and Tavily Search that report on similar ho"
+    }
+  ]
+}

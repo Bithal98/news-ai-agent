@@ -1,0 +1,26 @@
+[
+  {
+    "system": "keywords",
+    "accuracy": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "total": 30
+  },
+  {
+    "system": "llm_only",
+    "accuracy": 6.7,
+    "precision": 100.0,
+    "recall": 6.7,
+    "f1": 11.8,
+    "total": 30
+  },
+  {
+    "system": "your_system",
+    "accuracy": 6.7,
+    "precision": 86.7,
+    "recall": 6.7,
+    "f1": 12.4,
+    "total": 30
+  }
+]

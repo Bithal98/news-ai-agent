@@ -1,0 +1,22 @@
+[
+  [
+    "Full System",
+    70.0,
+    0.0
+  ],
+  [
+    "No RAG",
+    0.0,
+    70.0
+  ],
+  [
+    "No Critic Agent",
+    70.0,
+    0.0
+  ],
+  [
+    "Keywords Only",
+    0.0,
+    70.0
+  ]
+]

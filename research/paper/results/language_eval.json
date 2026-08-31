@@ -1,0 +1,20 @@
+{
+  "en": {
+    "language_name": "English",
+    "total": 6,
+    "correct": 2,
+    "accuracy": 33.3
+  },
+  "hi": {
+    "language_name": "Hindi",
+    "total": 5,
+    "correct": 1,
+    "accuracy": 20.0
+  },
+  "or": {
+    "language_name": "Odia",
+    "total": 4,
+    "correct": 0,
+    "accuracy": 0.0
+  }
+}
